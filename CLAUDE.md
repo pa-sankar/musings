@@ -104,6 +104,7 @@ Snippet goes in `<head>` of every HTML page:
 | `the-peer-whos-too-polite` | The peer who's too polite, and the liar who's worse (series part 4 of 5) | Listed |
 | `grade-the-room-not-the-gap` | Grade the room, not the gap you planted (series part 5 of 5) | Listed |
 | `same-well-different-problem` | Same well, different problem (series bonus piece) | Listed |
+| `learn-then-live` | The certificate is not the education | Listed |
 | `segregation` | Isn't Segregation Illegal? | **Unlisted** — pending pledge form URL + homepage card |
 
 ---
