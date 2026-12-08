@@ -130,6 +130,8 @@ Sankar downloads a fresh export from the Google Form over `Musings Blog Subscrib
   PYTHONIOENCODING=utf-8 python email-notifier/manage_subscriber.py --email x@y.com --status do-not-send --note "asked to unsubscribe 2026-09-24"
   ```
 
+**Google Form download name:** the export arrives as `Musings Blog Subscribers - Form Responses 1.csv`. Copy it over `Musings Blog Subscribers.csv` (same columns) rather than repointing `config.json`'s `subscribers_csv`, then delete the downloaded copy.
+
 **Workflow whenever the CSV is re-downloaded:** run `sync_subscribers.py` → run `welcome.py` with no arguments (it auto-sends to everyone active and not yet welcomed) → for any unsubscribe/bounce, run `manage_subscriber.py`.
 
 ### notify.py — new-article blast to all active subscribers
