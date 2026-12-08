@@ -105,7 +105,7 @@ Snippet goes in `<head>` of every HTML page:
 | `grade-the-room-not-the-gap` | Grade the room, not the gap you planted (series part 5 of 5) | Listed |
 | `same-well-different-problem` | Same well, different problem (series bonus piece) | Listed |
 | `learn-then-live` | The certificate is not the education | Listed |
-| `segregation` | Isn't Segregation Illegal? | **Unlisted** — pending pledge form URL + homepage card |
+| `segregation` | Isn't Segregation Illegal? | **Unlisted** — on hold, to be rewritten before publishing |
 
 ---
 
@@ -172,5 +172,5 @@ PYTHONIOENCODING=utf-8 python email-notifier/welcome.py --email jagan.xbox@gmail
 
 ## Pending items
 
-- `segregation/`: replace `PLEDGE_FORM_LINK_TBD` with actual Google Form URL, then add to homepage slider
+- `segregation/`: on hold — to be rewritten/updated before publishing (still has `PLEDGE_FORM_LINK_TBD` placeholder; needs homepage card when ready)
 - AI curiosity series: complete. All 5 parts plus the bonus piece are published and listed. Hub has no more "Coming soon" badges.
